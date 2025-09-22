@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人网站</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#64748b',
+                        accent: '#10b981',
+                        light: '#f1f5f9',
+                        dark: '#1e293b'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .card-hover {
+                transition: transform 0.3s ease, box-shadow 0.3s ease;
+            }
+            .card-hover:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans text-dark">
+    <!-- 顶部导航栏 -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-6">
+            <!-- 网站标题居中 -->
+            <h1 class="text-[clamp(1.8rem,3vw,2.5rem)] font-bold text-primary text-center">我的个人网站</h1>
+            
+            <!-- 导航菜单分散居中排布 -->
+            <nav class="mt-6">
+                <ul class="flex justify-around items-center max-w-3xl mx-auto text-lg">
+                    <li><a href="index.html" class="text-primary font-medium hover:text-accent transition-colors duration-300 flex items-center"><i class="fa fa-home mr-2"></i>首页</a></li>
+                    <li><a href="myinfo.html" class="text-secondary hover:text-primary transition-colors duration-300 flex items-center"><i class="fa fa-user mr-2"></i>我的信息</a></li>
+                    <li><a href="myskills.html" class="text-secondary hover:text-primary transition-colors duration-300 flex items-center"><i class="fa fa-cogs mr-2"></i>我的技能</a></li>
+                    <li><a href="contact.html" class="text-secondary hover:text-primary transition-colors duration-300 flex items-center"><i class="fa fa-envelope mr-2"></i>联系方式</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 主要内容区 -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- 毕业院校和最新动态在一行 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+            <!-- 毕业院校信息 -->
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center"><i class="fa fa-university text-primary mr-2"></i>毕业院校等</h2>
+                <div class="space-y-4">
+                    <div>
+                        <h3 class="font-semibold text-gray-700">姓名</h3>
+                        <p class="text-gray-600">徐辰梅</p>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold text-gray-700">教育背景</h3>
+                        <p class="text-gray-600 mt-1">山东师范大学 计算机科学与技术专业 本科</p>
+                        <p class="text-gray-600">2024年9月 - 2028年6月</p>
+                    </div>
+                    
+                    <div>
+                        <h3 class="font-semibold text-gray-700">经历</h3>
+                        <ul class="text-gray-600 space-y-1 mt-1">
+                            <li>• 2025-2026 担任班级心理委员</li>
+                            <li>• 2024-2025 担任班级学习委员</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 最新动态 -->
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center"><i class="fa fa-bell text-accent mr-2"></i>最新动态</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <div class="bg-light rounded-full p-2 mr-3">
+                            <i class="fa fa-graduation-cap text-primary"></i>
+                        </div>
+                        <div>
+                            <p class="text-gray-700">完成了毕业论文答辩，获得优秀成绩</p>
+                            <p class="text-sm text-gray-500">2024-06-15</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="bg-light rounded-full p-2 mr-3">
+                            <i class="fa fa-trophy text-accent"></i>
+                        </div>
+                        <div>
+                            <p class="text-gray-700">获得校级优秀毕业生称号</p>
+                            <p class="text-sm text-gray-500">2024-06-10</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="bg-light rounded-full p-2 mr-3">
+                            <i class="fa fa-users text-primary"></i>
+                        </div>
+                        <div>
+                            <p class="text-gray-700">参加了毕业生就业双选会，收到3家公司offer</p>
+                            <p class="text-sm text-gray-500">2024-05-28</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="bg-light rounded-full p-2 mr-3">
+                            <i class="fa fa-book text-accent"></i>
+                        </div>
+                        <div>
+                            <p class="text-gray-700">发表了一篇关于人工智能的学术论文</p>
+                            <p class="text-sm text-gray-500">2024-05-15</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 搜索引擎 -->
+        <div class="bg-white rounded-xl shadow-lg p-6 mb-8 card-hover">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <h2 class="text-xl font-bold text-gray-800 mb-4 md:mb-0">实践经历</h2>
+                <div class="w-full md:w-auto flex w-full max-w-md">
+                    <input type="text" placeholder="搜索经历..." class="flex-1 px-4 py-3 border border-gray-300 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                    <button class="bg-primary hover:bg-primary/90 text-white px-6 py-3 rounded-r-lg transition-colors duration-300">
+                        <i class="fa fa-search mr-1"></i> 搜索
+                    </button>
+                </div>
+            </div>
+            
+            <!-- 实践经历内容 -->
+            <div class="mt-6 space-y-4">
+                <div class="border-l-4 border-primary pl-4 py-2">
+                    <h3 class="font-bold text-lg">学生会工作经历</h3>
+                    <p class="text-gray-600 mt-1">担任学生会科技创新部成员，组织策划多场学术讲座和知识竞赛，参与人数超过800人。</p>
+                </div>
+                
+                <div class="border-l-4 border-primary pl-4 py-2">
+                    <h3 class="font-bold text-lg">社会实践项目</h3>
+                    <p class="text-gray-600 mt-1">参与东韩吉社区志愿服务项目，负责活动组织与协调工作，累计服务时长超过300小时，团队获得市级优秀社会实践团队。</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 优势学科和其他信息 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- 优势学科 -->
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center"><i class="fa fa-book text-primary mr-2"></i>优势学科</h2>
+                <div class="space-y-5">
+                    <div class="bg-light p-5 rounded-lg">
+                        <h3 class="font-semibold text-primary text-lg">计算机科学与技术</h3>
+                        <p class="text-gray-600 mt-2">• 核心课程：数据结构、算法分析、数据库系统、人工智能</p>
+                        <p class="text-gray-600">• 技能：Python、Java、C++、机器学习基础</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 其他信息 -->
+            <div class="bg-white rounded-xl shadow-lg p-6 card-hover">
+                <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center"><i class="fa fa-info-circle text-primary mr-2"></i>其他信息</h2>
+                <div class="space-y-6">
+                    <div class="flex items-start">
+                        <div class="bg-light rounded-full p-3 mr-4">
+                            <i class="fa fa-users text-primary text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700 text-lg">班级与职务</h3>
+                            <p class="text-gray-600 mt-1">2024级计算机科学与技术1班</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="bg-light rounded-full p-3 mr-4">
+                            <i class="fa fa-star text-accent text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700 text-lg">德育表现</h3>
+                            <p class="text-gray-600 mt-1">班级中上游</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-start">
+                        <div class="bg-light rounded-full p-3 mr-4">
+                            <i class="fa fa-certificate text-primary text-xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700 text-lg">证书与荣誉</h3>
+                            <p class="text-gray-600 mt-1">普通话二甲</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white mt-12 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 我的个人网站 - 版权所有</p>
+            <p class="mt-2 text-gray-400">联系方式：example@email.com</p>
+        </div>
+    </footer>
+
+    <!-- 页面交互脚本 -->
+    <script>
+        // 为当前页面导航项添加活跃状态
+        const currentPath = window.location.pathname.split('/').pop();
+        document.querySelectorAll('nav a').forEach(link => {
+            if (link.getAttribute('href') === currentPath) {
+                link.classList.add('text-accent', 'font-bold');
+                link.classList.remove('text-secondary', 'text-primary');
+            }
+        });
+
+        // 搜索功能
+        document.querySelector('button').addEventListener('click', function() {
+            const searchTerm = document.querySelector('input').value.trim();
+            if (searchTerm) {
+                alert(`搜索内容: "${searchTerm}"\n在实际应用中，这里会触发搜索逻辑`);
+            } else {
+                alert('请输入搜索内容');
+            }
+        });
+
+        // 回车键触发搜索
+        document.querySelector('input').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                document.querySelector('button').click();
+            }
+        });
+    </script>
+</body>
+</html>
